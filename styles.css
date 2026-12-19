@@ -892,3 +892,39 @@ button, a {
     transition-duration: .01ms !important;
   }
 }
+/* BETTER SPACING */
+.section,
+.hero,
+.contact-section {
+  padding-left: max(7%, calc((100% - 1200px) / 2));
+  padding-right: max(7%, calc((100% - 1200px) / 2));
+}
+
+.site-header {
+  padding-left: 7%;
+  padding-right: 7%;
+}
+
+.quick-actions {
+  padding-left: 8%;
+  padding-right: 8%;
+}
+
+.footer {
+  padding-left: 7%;
+  padding-right: 7%;
+}
+
+@media (max-width: 650px) {
+  .hero,
+  .section,
+  .contact-section {
+    padding-left: 7%;
+    padding-right: 7%;
+  }
+
+  .quick-actions {
+    padding-left: 7%;
+    padding-right: 7%;
+  }
+}
