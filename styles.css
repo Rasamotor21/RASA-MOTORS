@@ -960,3 +960,14 @@ button, a {
     padding-right: 8%;
   }
 }
+<div class="contact-float">
+  <a href="tel:09120209702" class="call-btn">
+    ☎ تماس با رسا موتور
+  </a>
+
+  <a href="https://wa.me/989120209702" 
+     class="whatsapp-btn" 
+     target="_blank">
+    پیام در واتساپ
+  </a>
+</div>
