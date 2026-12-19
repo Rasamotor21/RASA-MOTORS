@@ -927,4 +927,36 @@ button, a {
     padding-left: 7%;
     padding-right: 7%;
   }
+}/* EXTRA PAGE SPACING */
+
+.hero,
+.section,
+.contact-section {
+  padding-left: 9%;
+  padding-right: 9%;
+}
+
+.site-header,
+.footer {
+  padding-left: 8%;
+  padding-right: 8%;
+}
+
+.quick-actions {
+  padding-left: 9%;
+  padding-right: 9%;
+}
+
+@media (max-width: 650px) {
+  .hero,
+  .section,
+  .contact-section {
+    padding-left: 8%;
+    padding-right: 8%;
+  }
+
+  .quick-actions {
+    padding-left: 8%;
+    padding-right: 8%;
+  }
 }
